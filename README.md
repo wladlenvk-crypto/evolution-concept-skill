@@ -1,5 +1,15 @@
 # AgentSkill: «Концепция развития Владлена В.К.»
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![GitHub last commit](https://img.shields.io/github/last-commit/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
+[![GitHub stars](https://img.shields.io/github/stars/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
+[![GitHub created](https://img.shields.io/github/created-at/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
+
+**English version:** [README_EN.md](README_EN.md) | **История изменений:** [CHANGELOG.md](CHANGELOG.md)
+
+---
+
+
 > **Ключ:** `EVOLUTION_CONCEPT_VK_2026`
 > **Назначение:** готовый AgentSkill (навык) для агентных ИИ-систем (Claude Skills, OpenAI, другие), дающий агенту доступ к полному тексту книги «Концепция развития. Нетривиальный взгляд на эволюцию» (RU + EN) и инструкции по её использованию.
 
@@ -47,3 +57,4 @@ evolution-concept/
 ## Лицензия
 
 Контент книги — **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Автор: **Владлен В.К.**
+
