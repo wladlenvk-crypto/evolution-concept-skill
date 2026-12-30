@@ -4,6 +4,8 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
 [![GitHub stars](https://img.shields.io/github/stars/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
 [![GitHub created](https://img.shields.io/github/created-at/wladlenvk-crypto/evolution-concept-skill)](https://github.com/wladlenvk-crypto/evolution-concept-skill)
+[![HF SFT Dataset](https://img.shields.io/badge/HF%20SFT%20Dataset-evolution--concept--sft-yellow)](https://huggingface.co/datasets/WladlenVK/evolution-concept-sft)
+[![HF Pretrain Dataset](https://img.shields.io/badge/HF%20Pretrain%20Dataset-evolution--concept--pretrain-yellow)](https://huggingface.co/datasets/WladlenVK/evolution-concept-pretrain)
 
 **English version:** [README_EN.md](README_EN.md) | **История изменений:** [CHANGELOG.md](CHANGELOG.md)
 
